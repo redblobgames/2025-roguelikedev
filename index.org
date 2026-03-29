@@ -1451,7 +1451,7 @@ Other things I considered but didn't get around to:
     }
   </style>
 
-  Created 18 Jun 2020 with the help of <a href="https://ondras.github.io/rot.js/hp/">rot.js</a>; &#160;
+  Created 18 Jun 2020 with the help of <a href="https://ondras.github.io/rot.js/hp/">rot.js</a>;
   <!-- hhmts start -->Last modified: 31 Aug 2025<!-- hhmts end -->
 </x:footer>
 #+end_export
