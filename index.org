@@ -824,7 +824,7 @@ It's starting to come together!
 
 ** Health bar
 :PROPERTIES:
-:CUSTOM_ID: health-bar
+:CUSTOM_ID: health-bar-ui
 :END:
 
 [[http://rogueliketutorials.com/tutorials/tcod/part-7/][Part 7]] of the Python tutorial covers three topics:
